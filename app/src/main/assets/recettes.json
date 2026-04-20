@@ -1,0 +1,24 @@
+{
+  "recettes": [
+    {
+      "nom": "Salade de pommes",
+      "ingredients": "pommes, olives, huile d'olive, citron"
+    },
+    {
+      "nom": "Poulet Grillé",
+      "ingredients": "poulet, riz, épices, légumes"
+    },
+    {
+      "nom": "Smoothie Vert",
+      "ingredients": "épinards, banane, lait d'amande, miel"
+    },
+    {
+      "nom": "Quinoa aux Légumes",
+      "ingredients": "quinoa, courgette, poivron, tomate"
+    },
+    {
+      "nom": "Salade de fruits",
+      "ingredients": "fraise, orange, kiwi, mangue"
+    }
+  ]
+}
