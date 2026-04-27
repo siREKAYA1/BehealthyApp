@@ -53,6 +53,7 @@ class LoginActivity : AppCompatActivity() {
 
             Toast.makeText(this, "Bienvenue $clientName !", Toast.LENGTH_SHORT).show()
 
+            // Navigate to ListeRecettesActivity (Original destination)
             val intent = Intent(this, ListeRecettesActivity::class.java)
             startActivity(intent)
         }

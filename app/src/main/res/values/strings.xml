@@ -5,5 +5,20 @@
     <string name="name">Votre nom</string>
     <string name="souvenir">Se souvenir de moi</string>
     <string name="connexion">Connexion</string>
-    <string name="login_title">Connexion Client</string>
+
+    <!-- Sports Products Array for TP6 -->
+    <string-array name="sports_products">
+        <item>🏃‍♂️ Tapis de course</item>
+        <item>🚴‍♂️ Vélo elliptique</item>
+        <item>🏋️‍♂️ Rameur</item>
+        <item>🧘 Tapis de yoga</item>
+        <item>💪 Haltères 5kg</item>
+        <item>🎯 Accessoires Pilates</item>
+        <item>⚽ Ballon de sport</item>
+        <item>🪢 Corde à sauter</item>
+        <item>📱 Montre connectée</item>
+        <item>🧤 Gants de musculation</item>
+        <item>🏀 Ballon Basketball</item>
+        <item>🎾 Raquette Tennis</item>
+    </string-array>
 </resources>
